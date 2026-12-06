@@ -121,6 +121,12 @@ A mobile video hub for news content distribution.
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JusticeJatau&layout=compact&theme=radical)
 
+
+## GitHub Contribution Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=JusticeJatau&theme=dark&hide_border=true)](https://git.io/streak-stats)
+
+
 ---
 
 ## Connect With Me
